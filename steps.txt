@@ -1,0 +1,15 @@
+1)npm init -y: Generates a package.json file with project metadata such as name, version, description, entry point, test scripts, and license.
+2)npm install express dotenv
+3) hide node_modules by creating a file .gitignore.
+4) inside package.json add "type".
+5) write index.js file.
+6) add the script in the package.JSON file.  #this --watch flag says node.js to restart the program whenever the file changes.
+7) make src folder and following files:
+   app.js : setting up that express application with the right middleware.
+   server.js: running the server, implementing some logging and everything else to make sure that server is running properly.
+   index.js: just a starting point.
+8) also create config folder; and controller folder(related to model-view controller paradigm).
+9) create middleware folder: middleware are functions that are run before or after some other functions that our app does. ex. logging function.
+10)create model folder that defines how our database schema and models look like.
+11) route folder: defines api routes 
+12) utils for utility functions and validation folder too.
