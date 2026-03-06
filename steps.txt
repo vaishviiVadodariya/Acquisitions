@@ -13,3 +13,5 @@
 10)create model folder that defines how our database schema and models look like.
 11) route folder: defines api routes 
 12) utils for utility functions and validation folder too.
+13) make the initial structure. 
+14)after creating database model; add users table:: configure package.json then. run foll comds --> npm run db:generate; then run npm run db:migrate to push changes into the neon.
